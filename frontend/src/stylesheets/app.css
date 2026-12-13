@@ -150,7 +150,7 @@ body {
 
 .attempts-pill {
   background: var(--primary);
-  color: white;
+  color: black;
   font-weight: 800;
   font-size: 0.85rem;
   padding: 0.2rem 0.6rem;
@@ -177,7 +177,7 @@ body {
   background: rgba(15, 23, 42, 0.5);
   border-bottom: 4px solid teal;
   border-radius: 6px 6px 0 0;
-  color: #fff;
+  color: #0c0c0c;
 }
 
 .revealed-letter-anim {
@@ -195,6 +195,7 @@ body {
   align-items: center;
   margin-top: 1rem;
 }
+
 
 /* --- DRAGON EFFECTS UPDATED BELOW --- */
 
@@ -276,6 +277,7 @@ body {
 
 /* --- END DRAGON EFFECTS --- */
 
+
 .keyboard-container {
   display: flex;
   flex-direction: column;
@@ -299,7 +301,7 @@ body {
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.15);
   background: rgba(84, 94, 110, 0.85);
-  color: #fff;
+  color: #0a0a0a;
   cursor: pointer;
   box-shadow: 0 4px 0 rgba(0, 0, 0, 0.3);
   transition: all 0.12s cubic-bezier(0.4, 0, 0.2, 1);
